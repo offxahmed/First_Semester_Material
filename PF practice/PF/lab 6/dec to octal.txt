@@ -1,0 +1,23 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+ int DecToOctal(int dec){
+    int pow=1;
+    int octal=0;
+    while(dec>0){
+         int R=dec%8;
+         dec=dec/8;
+         octal=octal+(R*pow);
+         pow*=10;
+         }
+     return octal;
+}
+    
+int main() {
+    int dec;
+    cout<<"enter a number"<<endl;
+    cin>>dec;
+   
+   cout<<"octal is"<<DecToOctal(dec)<<endl;
+    return 0;
+}

@@ -1,0 +1,15 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+int disc(int a,int b,int c){
+    int X=(b*b)-4*a*c;
+    return X;
+}
+int main() {
+   
+   cout<<disc(2,3,4)<<endl;
+   
+   
+   
+    return 0;
+}

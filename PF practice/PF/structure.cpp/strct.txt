@@ -1,0 +1,15 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+ struct box{
+        int height,width,length;
+    }b;
+int main() {
+   b.height=3;
+   b.length=5;
+   b.width=7;
+   int V=b.height*b.length*b.width;
+   cout <<"volume is"<<"  "<<V<<endl;;
+
+    return 0;
+}

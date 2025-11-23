@@ -1,0 +1,10 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include<cstring>
+using namespace std;
+int main() {
+    string c1="beautiful";
+    cout<<c1.length()<<endl;
+
+    return 0;
+}

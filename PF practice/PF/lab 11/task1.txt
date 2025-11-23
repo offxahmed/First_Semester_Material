@@ -1,0 +1,27 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include<array>
+#include<vector>
+using namespace std;
+void TransposeArr(int array[3][3],int TnsArr[3][3]){
+    for(int i=0;i<3;i++){
+        for(int j=0;j<3;j++){
+            TnsArr[i][j]=array[j][i];
+        }
+    }
+  return ;  
+}
+int main() {
+       int array[3][3]={{1,2,3},{4,5,6},{7,8,9}};
+       int TnsArr[3][3];
+     TransposeArr(array,TnsArr);
+         for(int i=0;i<3;i++){
+        for(int j=0;j<3;j++){
+            cout<<TnsArr[i][j]<<"  ";
+        }
+        cout<<endl;
+    }
+
+    
+    return 0;
+}

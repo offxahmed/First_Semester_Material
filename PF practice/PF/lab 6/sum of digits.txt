@@ -1,0 +1,19 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include <cmath>
+#include <climits>
+using namespace std;
+int sumDigit(int N){
+    int lastdigit;
+    int sum=0;
+    while(N>0){
+        lastdigit=N%10;
+        sum=sum+lastdigit;
+       N=N/10;
+    }
+    return sum;
+}
+int main() {
+   cout<<sumDigit(12345)<<endl;
+    return 0;
+}

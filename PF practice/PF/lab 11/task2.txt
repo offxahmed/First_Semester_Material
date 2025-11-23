@@ -1,0 +1,23 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+void RowTotal(int array[3][3],int RowT[3]){
+    for(int i=0;i<3;i++){
+        int sum=0;
+        for(int j=0;j<3;j++){
+            sum+=array[i][j];
+            cout<<array[i][j]<<"  ";
+        }
+        RowT[i] = sum;
+       cout<<sum<<"  "<<endl;
+       
+    }
+     
+}
+int main() {
+    int array[3][3]={{1,2,3},{4,5,6},{7,8,9}};
+    int RowT[3];
+    RowTotal(array,RowT);
+    
+    return 0;
+}

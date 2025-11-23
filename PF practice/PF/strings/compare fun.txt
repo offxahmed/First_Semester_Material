@@ -1,0 +1,11 @@
+#include <iostream>
+#include<cstring>
+using namespace std;
+int main() {
+    char c1[50]="BCE";
+    char c2[50]="BSE";
+    int z=strcmp(c1,c2);
+    cout << z;
+
+    return 0;
+}

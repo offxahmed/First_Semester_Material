@@ -1,0 +1,17 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include <cstring>
+using namespace std;
+int main() {
+     char str[12];
+    cout<<"enter char array"<<endl;
+    cin.getline(str,12);
+    
+     cout <<str<<endl;
+     cout <<"length of array is :"<<strlen(str)<<endl;
+     for(char ch: str){
+         cout<<ch<<"  ";
+     }
+
+    return 0;
+}

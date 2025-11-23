@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+int main() {
+    
+    int n;
+    cin>>n;
+     int sum=0;
+    while(n>0){
+      int   lastdigit=n%10;
+  sum=sum+lastdigit;       // add the last digit
+        n=n/10;             // remove the last digit
+    }
+   cout << "nmb of digits is"<<sum<<endl;
+
+    return 0;
+}

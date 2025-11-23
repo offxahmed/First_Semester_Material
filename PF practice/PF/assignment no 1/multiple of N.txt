@@ -1,0 +1,18 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+int main() {
+   int N;
+   cout<<"enter integer"<<endl;
+   cin>>N;
+   for(int i=1;i<25;i++){
+       int X=N*i;
+       
+           cout<<X<<endl;
+       }
+   
+    
+    
+
+    return 0;
+}

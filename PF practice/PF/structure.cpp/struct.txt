@@ -1,0 +1,23 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+struct student {
+    int marks;
+    float avg;
+    char grade;
+    int rollNo;
+};
+int main() {
+    student s;
+    s.marks=10;
+     s.avg =89.456;
+      s.grade='A';
+       s.rollNo=29;
+    
+   cout << "marks is "<<s.marks<<endl;
+   cout << "roll no  is "<<s.rollNo<<endl;
+   cout << "grade is "<<s.grade<<endl;
+   cout << "average  is "<<s.avg<<endl;
+
+    return 0;
+}

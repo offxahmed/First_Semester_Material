@@ -1,0 +1,16 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+int main() {
+   int vi,t,a;
+   cout<<"enter vi"<<endl;
+    cin>>vi;
+   cout<<"enter t"<<endl;
+    cin>>t;
+   cout<<"enter a"<<endl;
+   cin>>a;
+   int k=vi*t+(0.5)*a*(t*t);
+   cout<<k<<endl;
+   
+    return 0;
+}

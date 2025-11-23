@@ -1,0 +1,17 @@
+#include<iostream>
+#include<string>
+using namespace std;
+
+int  minOfTwo(int a,int b){
+    if(a>b){
+        return b;
+    }
+    else{
+        return a;
+    }
+}
+int main(){
+    cout<<minOfTwo(7,72)<<endl;
+    cout<<minOfTwo(67,6)<<endl;
+    return 0;
+}

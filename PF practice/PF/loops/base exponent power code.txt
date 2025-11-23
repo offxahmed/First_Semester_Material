@@ -1,0 +1,15 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include<cmath>
+using namespace std;
+int main() {
+    int result,base,exponent;
+    cout<<"enter base"<<endl;
+    cin>>base;
+    cout<<"enter exponent"<<endl;
+    cin>>exponent;
+    result=pow(base,exponent);
+    
+    cout<<result<<endl;
+    return 0;
+}

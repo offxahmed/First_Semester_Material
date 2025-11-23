@@ -1,0 +1,21 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+int SUMX(){
+     int sum=0;
+    int lastdigit;
+    int n;
+    cin>>n;
+    while(n>0){
+    lastdigit=n%10;
+    sum=sum+lastdigit;
+    n=n/10;
+    }
+return sum;
+}
+int main() {
+   
+    cout << SUMX()<<endl;
+
+    return 0;
+}

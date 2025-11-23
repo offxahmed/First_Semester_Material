@@ -1,0 +1,21 @@
+// Online C++ compiler to run C++ program online
+
+#include <iostream>
+#include <climits>
+using namespace std;
+int main() {
+    int a=0,b=1,N,next,count=2;
+        cout<<"ENTER LIMit"<<endl;
+        cin>>N;
+        cout<<a<<"  "<<b;
+        while(count<N){
+            next=a+b;
+            cout<<"  "<<next;
+            count++;
+            a=b;
+            b=next;
+           
+           
+        }
+    return 0;
+}

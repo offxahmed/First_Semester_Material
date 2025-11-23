@@ -1,0 +1,23 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+char grade(int marks){
+    if(marks>=80){
+        cout<<"A"<<endl;
+    }
+    if(marks<80&&marks>=50){
+        cout<<"B"<<endl;
+    }
+    if(marks<50){
+        cout<<"F"<<endl;
+    }
+    return marks;
+}
+int main() {
+    int marks;
+    cout<<"enter marks"<<endl;
+    cin>>marks;
+cout<<grade(marks)<<endl;
+
+    return 0;
+}

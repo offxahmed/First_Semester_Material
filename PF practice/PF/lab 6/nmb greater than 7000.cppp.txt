@@ -1,0 +1,18 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include<array>
+using namespace std;
+int main() {
+    int array[]={-1,9000,6000,9000,7890,9998,7776,-9989,6666,5544,444,3333,9999,7877,-9898,3456,2345,-11,-1234,-8878};
+    int count=0;
+    int size=20;
+    
+    for(int i=0;i<size;i++){
+        if(array[i]>=7000){
+            count++;
+        }
+    }
+    cout << "nmb greater than 7000 are  "<<count<<endl;
+
+    return 0;
+}

@@ -1,0 +1,12 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+int main() {
+    int dl,rp;
+a   cout<<"enter amount in dollars:"<<endl;
+    cin>>dl;
+    rp=dl*278.10;
+    cout << "amount in rupeers is"<<rp<<endl;
+
+    return 0;
+}

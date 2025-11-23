@@ -1,0 +1,16 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include <fstream>
+using namespace std;
+int main() {
+   ofstream f;
+   f.open("text.txt");
+   f<<"i'm studing file handling"<<endl;
+   f.close();
+   string st;
+   ifstream f1;
+   f1.open("text.txt");
+   getline(f1,st);
+  cout<<st;
+    return 0;
+}
